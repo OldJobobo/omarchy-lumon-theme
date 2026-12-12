@@ -33,8 +33,7 @@
 #                                          ＵＮＩＴＥＤ ＩＮ 𝙎𝙀𝙑𝙀𝙍𝘼𝙉𝘾𝙀                                            
 
 # Main background, empty for terminal default, need to be empty if you want transparent background
-# theme[main_bg]=""
-theme_background=false
+theme[main_bg]=""
 
 # Main text color
 theme[main_fg]="#d6e2ee"
